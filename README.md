@@ -1,5 +1,6 @@
 String Calculator
 A simple string-based calculator with a single method:
+
 int add(string numbers)
 
 Features
