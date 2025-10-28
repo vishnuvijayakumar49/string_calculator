@@ -1,16 +1,15 @@
-String Calculator
-A simple string-based calculator with a single method:
+**Problem Statement**
 
-int add(string numbers)
 
-Features
-Returns the sum of comma or newline-separated numbers.
-Supports custom delimiters (e.g., //;\n1;2 → 3).
-Returns 0 for empty input.
-Throws an exception for negative numbers, listing all negatives in the message.
-Examples
-"" → 0  
-"1" → 1  
-"1,5" → 6  
-"1\n2,3" → 6  
-"//;\n1;2" → 3  
+Create a String calculator with method add(string numbers) that returns sum of comma-separated numbers.
+
+
+**Implemented Features**
+
+- [x] Empty string returns 0
+- [x] Single number returns the number itself
+- [x] Two numbers return their sum
+- [x] Any amount of numbers supported
+- [x] Newlines between numbers handled
+- [x] Custom delimiters supported (//[delimiter]\n[numbers])
+- [x] Negative numbers throw exception with all negatives listed
