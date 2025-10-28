@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 class StringCalculator
   def add(numbers)
     return 0 if numbers.empty?
@@ -11,13 +13,13 @@ class StringCalculator
   private
 
   def parse_delimiter_and_numbers(input)
-    if input.start_with?("//")
+    if input.start_with?('//')
       parts = input.split("\n", 2)
-      delimiter = parts[0][2..-1]
-      numbers_string = parts[1] || ""
+      delimiter = parts[0][2..]
+      numbers_string = parts[1] || ''
       [delimiter, numbers_string]
     else
-      [",", input]
+      [',', input]
     end
   end
 
